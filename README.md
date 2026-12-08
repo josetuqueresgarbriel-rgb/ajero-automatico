@@ -1,4 +1,4 @@
-# ajero-automatico
+# cajero-automatico
 # Cajero Automático Simulado
 
 Proyecto de **Lógica de Programación** (Aprendizaje Autónomo 2), hecho en Python.
